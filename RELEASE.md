@@ -4,6 +4,12 @@ One section per release, newest first. Each release's source
 archives and `SHA256SUMS` are attached to its GitHub Release, not
 committed here — see that release's assets.
 
+## android-v1.0.2-102
+
+- App version: 1.0.2
+- App bundle asset: `android-release.aab`
+- App bundle SHA-256: `094884359631aead5e9f4e4cb48ea65cfda233e15b6ffef21056e7d5655aea39`
+
 ## android-v1.0.1-101
 
 - App version: 1.0.1
